@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenBridge</title>
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+</head>
+
+<body>
+
+    <!-- header///////////////////////////////////////////////////////////////////////////// -->
+    <section id="header">
+        <div class="header-top">
+         <div class="header-name">
+             <h1>GreenBridge</h1>
+             <h2>グリーンブリッジ</h2>
+         </div>
+ 
+        <div id="navigation">
+         <nav>
+             <ul class="navi-menu">
+                 <li><a href="index.html">HOME</a></li>
+                 <li><a href="profile.html">PROFILE</a></li>
+                 <li><a href="service.html">SERVICE</a></li>
+                 <li><a href="works.html">WORKS</a></li>
+                 <!-- <li><a href="enindex.html">ENGLISH</a></li> -->
+             </ul>
+         </nav>
+ 
+         <div class="navi-button">
+             <span></span>
+             <span></span>
+         </div>
+ 
+         <div class="mask"></div>
+ 
+        </div>
+        </div>
+ 
+        <div class="header-msg">
+         <h1>SERVICE</h1>
+ 
+            <div class="gb">
+             <h3>GreenBridge</h3>
+             <p>人と人を優しく繋ぐ</p>
+            </div>
+ 
+             <h2>
+                WHAT I DO
+             </h2>
+        </div> 
+ 
+     </section>
+
+     <!-- main ------------------------------------------------------------------------------------ -->
+
+     <main>
+        <section id="servise">
+            <h1>SERVICE</h1>
+            <hr>
+        </section>
+
+        
+            <section id="ser-det">
+              
+    
+                <div class="ser-top">
+                    <div class="ser-per">
+                        <img src="html.png" alt="html">
+                        <p>HTML</p>
+                    </div>
+    
+                    <div class="ser-per">
+                        <img src="css.png" alt="css">
+                        <p>CSS</p>
+                    </div>
+    
+                    <div class="ser-per">
+                        <img src="js.png" alt="javascript">
+                        <p>JavaScript</p>
+                    </div>
+                </div>
+    
+                <h2>デザインカンプに忠実に <br class="br-sp">コーティングを行います。</h2>
+    
+                <div class="ser-top">
+                    <div class="ser-per">
+                        <img src="respon.png" alt="responsive">
+                        <p>レスポンシブ対応</p>
+                    </div>
+    
+                    <div class="ser-per">
+                        <img src="sass.jpg" alt="sass">
+                        <p>Sass</p>
+                    </div>
+    
+                    <div class="ser-per">
+                        <img src="anime.png" alt="jQuery">
+                        <p>jQuery</p>
+                    </div>
+                </div>
+    
+                <h2>デザインのご相談承ります。</h2>
+            </section>
+    
+      
+            <section id="ser-sec">
+               <ul>
+                <li>・納期を最短でコーティング、納品いたします。</li>
+                <li>・ご希望であれば、デザインの段階から承ります。</li>
+                <li>・JavaScript.JQueryを活用して、<br class="br-sp"> 動的なWebサイトを作成いたします。 </li>
+                <li>・その他ご要望がございましたら、<br class="br-sp"> お気軽にお問い合わせください。</li>
+                <li class="li">※予約機能、メールフォームを実装する[PHP]言語は<br>
+                        ただいま準備中です。<br class="br-sp">
+                      ご迷惑お掛けします。もうしばらくお待ちください。</li>
+               </ul>
+            </section>
+     </main>
+    
+
+     <!-- footer,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, -->
+     <footer>
+        <h1>GreenBridge</h1>
+        <h2>グリーンブリッジ</h2>
+
+       <ul>
+        <hr class="f-br">
+        <li><a href="index.html">HOME</a></li>
+        <hr class="f-br">
+        <li><a href="profile.html">PROFILE</a></li>
+        <hr class="f-br">
+        <li><a href="service.html">SERVICE</a></li>
+        <hr class="f-br">
+        <li><a href="works.html">WORKS</a></li>
+        <hr class="f-br">
+        <!-- <li><a href="enindex.html">ENGLISH</a></li> -->
+       </ul>
+
+
+       <li class="go-top"><a href="#header">PAGE TOP</a></li>
+
+
+       <p>@ GreenBridge</p>
+     </footer>
+
+    <!-- css;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;; -->
+    <style>
+        #header{
+            background-image: url(snow.jpg);
+            background-size: cover;
+            background-position: center;
+            width: 100%;
+        }
+        main{
+            background-color: rgb(219, 241, 255);
+        }
+        #servise{
+            width: 100%;
+            padding-top: 60px;
+            padding-bottom: 50px;
+        }
+        #servise h1{
+            font-size: 35px;
+            font-family: 'Times New Roman', Times, serif;
+            text-align: center;
+        }
+        hr{
+            width: 50%;
+            height: 2px;
+            margin-left: 25%;
+            color: rgb(67, 67, 67);
+            background-color: rgb(67, 67, 67);
+            margin-top: 20px;
+        }
+
+.ser-top{
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+    margin-top: 50px;
+    
+}
+.ser-per img{
+    width: 250px;
+    box-shadow: dimgray 5px 7px;
+    border-style: solid;
+    border-color: rgb(67, 67, 67);
+}
+.ser-per p{
+    font-size: 20px;
+    color: rgb(67, 67, 67);
+    font-weight: 500;
+    margin-top: 15px;
+   text-align: center;
+}
+#ser-det h2{
+    margin-top: 15px;
+    text-align: center;
+    color: rgb(67, 67, 67);
+    font-size: 30px;
+    font-family: serif;
+    font-style: italic;
+}
+#ser-det{
+    width: 100%;
+    padding-top: 0px;
+    padding-bottom: 50px;
+}
+#ser-sec{
+    width: 100%;
+    padding-bottom: 60px;
+}
+#ser-sec ul{
+    margin-left: 25%;
+}
+.br-sp{
+    display: none;
+}
+#ser-sec ul li{
+    list-style: none;
+    line-height: 2;
+    font-size: 20px;
+}
+.li{
+    margin-top: 20px;
+}
+
+@media screen and (max-width:540px){
+    #header{
+            background-image: url(snow.jpg);
+            background-size: cover;
+            background-position: center;
+            width: 100%;
+        }
+        main{
+            background-color: rgb(219, 241, 255);
+            width: 100%;
+        }
+        #servise{
+            width: 100%;
+            padding-top: 60px;
+            padding-bottom: 50px;
+        }
+        #servise h1{
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            text-align: center;
+        }
+        hr{
+            width: 50%;
+            height: 2px;
+            margin-left: 25%;
+            color: rgb(67, 67, 67);
+            background-color: rgb(67, 67, 67);
+            margin-top: 20px;
+        }
+
+.ser-top{
+    flex-direction: column;
+    margin-top: 50px;
+    
+}
+.ser-per img{
+    width: 50%;
+    margin-left: 25%;
+    box-shadow: dimgray 5px 7px;
+    background-color: white;
+    border-style: solid;
+    margin-top: 10px;
+    border-color: rgb(67, 67, 67);
+}
+.ser-per p{
+    font-size: 20px;
+    color: rgb(67, 67, 67);
+    font-weight: 500;
+    margin-top: 15px;
+   text-align: center;
+}
+#ser-det h2{
+    margin-top: 15px;
+    text-align: center;
+    color: rgb(67, 67, 67);
+    font-size: 25px;
+    font-family: serif;
+    font-style: italic;
+}
+#ser-det{
+    width: 100%;
+    padding-top: 0px;
+    padding-bottom: 50px;
+}
+#ser-sec{
+    width: 100%;
+    padding-bottom: 60px;
+}
+#ser-sec ul{
+    width: 80%;
+    margin-left: 11%;
+}
+.br-sp{
+    display: block;
+}
+#ser-sec ul li{
+    list-style: none;
+    line-height: 2;
+    font-size: 20px;
+}
+.li{
+    margin-top: 20px;
+}
+}
+
+
+@media screen and (min-width:730px) and (max-width:850px){
+    #ser-det h2{
+    margin-top: 15px;
+    text-align: center;
+    color: rgb(67, 67, 67);
+    font-size: 35px;
+    font-family: serif;
+    font-style: italic;
+}
+.br-sp{
+    display: block;
+}
+    #ser-sec ul{
+    width: 80%;
+    margin-left: 11%;
+}
+#ser-sec ul li{
+    list-style: none;
+    line-height: 2;
+    font-size: 25px;
+}
+.ser-per img{
+    width: 200px;
+    margin-left: 2%;
+    box-shadow: dimgray 5px 7px;
+    background-color: white;
+    border-style: solid;
+    margin-top: 10px;
+    border-color: rgb(67, 67, 67);
+}
+}
+    
+</style>
+
+    <script src="script.js"></script>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+        ScrollReveal({ reset: false});
+        ScrollReveal().reveal('.header-msg h1', { delay: 700,origin:'right',distance:'100px',duration:1000});
+        ScrollReveal().reveal('.header-msg h2', { delay: 1300,origin:'left',distance:'100px',duration:1000});
+        ScrollReveal().reveal('.about-me p', { delay: 700,origin:'bottom',distance:'200px',duration:1000});
+        ScrollReveal().reveal('.ser-top img', { delay: 700,origin:'bottom',distance:'10px',duration:1000});
+       
+    </script>
+
+<script src="https://code.jquery.com/jquery-3.6.4.min.js" integrity="sha256-oP6HI9z1XaZNBrJURtCoUT5SUnxFr8s3BzRl+cbzUq8=" crossorigin="anonymous"></script>
+<script>
+       $(function() {
+            $("a[href^='#']:not([href='#'])").click(function(){
+                var target=$($(this).attr("href")).offset().top;
+                target-=10;
+                $("html,body").animate({scrollTop:target},900);
+                return false;
+            });
+        });
+</script>
+</body>
